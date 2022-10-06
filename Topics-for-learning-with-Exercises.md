@@ -1,6 +1,6 @@
 Learn the following topics (data types) using the list of examples given below. Do as many as you can and submit them every week in your github repo.
 
-## Weel-1: Integer, Floats and strings
+## Week-1: Integer, Floats and strings
 
 1. Convert an integer to a string
 2. Convert a string to an integer
@@ -32,8 +32,8 @@ Learn the following topics (data types) using the list of examples given below. 
 
 ## Week-4: File handling csv
 
-1.Read in a CSV file
-2.Parse the data in the CSV file
-3.Write the data back to a CSV file
-4.split a cSV file based on a filtering criteria (for example all the rows containing a certain word in a certain column)
-5.Read a CSV file with name, number, street, city, state, pin and create a new file containing state, city,number of houses in the state/city into another CSV file? 
+1. Read in a CSV file
+2. Parse the data in the CSV file
+3. Write the data back to a CSV file
+4. Split a CSV file based on a filtering criteria (for example all the rows containing a certain word in a certain column)
+5. Read a CSV file with name, number, street, city, state, pin and create a new file containing state, city,number of houses in the state/city into another CSV file? 
