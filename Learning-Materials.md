@@ -1,0 +1,5 @@
+1. [Think Python](https://greenteapress.com/wp/think-python/)
+2. [Invent your own games with Python](https://inventwithpython.com/invent4thed/)
+3. [Other free books by Al](https://inventwithpython.com/)
+4. [Official Python Documents](https://www.python.org/doc/)
+5. [A constantly updated source of Python Resources](https://awesome-python.com/)
